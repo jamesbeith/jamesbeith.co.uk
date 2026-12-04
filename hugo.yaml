@@ -1,5 +1,5 @@
 baseURL: https://www.jamesbeith.co.uk/
-languageCode: en-gb
+locale: en-GB
 title: James Beith
 theme: ["PaperMod"]
 params:
