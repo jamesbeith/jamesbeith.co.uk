@@ -3,7 +3,7 @@ title: "How to create a Django GeneratedField for extracting a timestamp from a 
 date: "2025-12-04T16:30:00+11:00"
 ---
 
-I recently read [How to use UUIDv7 in Python, Django and PostgreSQL](https://www.paulox.net/2025/11/14/how-to-use-uuidv7-in-python-django-and-postgresql/) from [Paolo Melchiorre](https://github.com/pauloxnet). I particularly liked the section demonstrating how to extend the model with a generated column that stores the timestamp extracted from the UUID.
+I recently read <!-- vale off -->[How to use UUIDv7 in Python, Django and PostgreSQL](https://www.paulox.net/2025/11/14/how-to-use-uuidv7-in-python-django-and-postgresql/)<!-- vale on --> from [Paolo Melchiorre](https://github.com/pauloxnet). I particularly liked the section demonstrating how to extend the model with a generated column that stores the timestamp extracted from the UUID.
 
 ```python
 from django.db import models

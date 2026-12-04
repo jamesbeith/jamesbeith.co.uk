@@ -96,7 +96,7 @@ I wanted to consistently use WhiteNoise and remove the conditional logic within 
 -     }
 ```
 
-In my test environment I set the environment variable to the WhiteNoise backend without manifest support.
+In my test environment, I configure the environment variable to use the WhiteNoise backend without manifest support..
 
 ```text
 WHITENOISE_BACKEND="whitenoise.storage.StaticFilesStorage"
@@ -154,7 +154,7 @@ This was because my test environment runs with Django’s `DEBUG = False`. The s
 + WHITENOISE_AUTOREFRESH = env.bool("WHITENOISE_AUTOREFRESH", False)
 ```
 
-In my test and local environments I set the environment variable.
+In my test and local environments, I configure the environment variable.
 
 ```text
 WHITENOISE_AUTOREFRESH=true

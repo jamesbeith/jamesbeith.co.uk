@@ -50,7 +50,7 @@ And I could use `unicode-escape` to retrieve the original filename later.
 'ACME™ Anvil.jpg'
 ```
 
-At first, I thought this didn’t work for all Unicode characters, namely [emoji ZWJ sequences](https://www.unicode.org/emoji/charts/emoji-zwj-sequences.html) which use `U+200D` to join the characters into a single glyph, for example.
+At first, I thought this didn’t work for all Unicode characters, namely [emoji ZWJ sequences](https://www.unicode.org/emoji/charts/emoji-zwj-sequences.html) which use <!-- vale off -->`U+200D`<!-- vale on --> to join the characters into a single glyph, for example.
 
 ```python
 >>> "😵‍💫".encode("ascii", "backslashreplace").decode()

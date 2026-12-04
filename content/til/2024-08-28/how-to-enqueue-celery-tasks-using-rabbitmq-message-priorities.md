@@ -7,7 +7,7 @@ aliases:
 
 I have some slow running, low priority Celery tasks that I don’t want holding up more important tasks. I learnt how to configure Celery tasks, and queues, to support message priorities. Note, the project in question uses Django, Celery, and RabbitMQ.
 
-Firstly, I needed to decide on my _priority values_. Whilst RabbitMQ supports priorities between 1 and 255, their docs highly recommend using values between 1 and 5.
+First, I needed to decide on my _priority values_. Whilst RabbitMQ supports priorities between 1 and 255, their docs highly recommend using values between 1 and 5.
 
 <!-- vale off -->
 
@@ -16,7 +16,7 @@ Firstly, I needed to decide on my _priority values_. Whilst RabbitMQ supports pr
 
 <!-- vale on -->
 
-I decided on using values between 1 and 3, which conveniently map to low, medium and high priority.
+I decided on using values between 1 and 3, which conveniently map to low, medium, and high priority.
 
 ```python
 class Priority(enum.IntEnum):
