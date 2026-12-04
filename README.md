@@ -45,7 +45,7 @@ vale sync
 To install Prettier, first install Node.js using a version manager such as [fnm](https://github.com/Schniz/fnm?tab=readme-ov-file#installation). Then enable the Corepack (Yarn) package manager.
 
 ```shell
-corepack enable
+npm install -g corepack
 ```
 
 Then you can install Prettier using.
@@ -64,6 +64,18 @@ You can also run the linting tools to automatically apply all available fixes us
 
 ```shell
 yarn fix
+```
+
+To upgrade Yarn, run.
+
+```shell
+corepack use yarn
+```
+
+To upgrade the project dependencies, run.
+
+```shell
+yarn up
 ```
 
 ## Deployment
